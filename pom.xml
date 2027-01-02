@@ -14,8 +14,8 @@
     <version>0.1.0-SNAPSHOT</version>
     <properties>
         <java.version>21</java.version>
-        <langchain4j.version>1.11.0</langchain4j.version>
-        <opentelemetry.version>1.56.0</opentelemetry.version>
+        <langchain4j.version>1.25.0</langchain4j.version>
+        <opentelemetry.version>1.69.1</opentelemetry.version>
     </properties>
     <dependencies>
         <dependency>
